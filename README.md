@@ -9,3 +9,4 @@
 -  Created intelligent automation tools integrating AI models, vector search, and AI Agents to power dynamic workflows.  
 -  Designed internal CLI tools and libraries for efficient data management, caching, and dev-friendly utilities.  
 -  Contributor to projects involving MongoDB Atlas Search, Redis caching, and event-driven architectures.
+-  test
